@@ -1,0 +1,5 @@
+Crea un programa por consola que tenga objetos y en los objetos tenga herencia e interfaces
+Se evaluará que un animal en particular tenga los métodos de Comer, Dormir y HacerSonido
+Se evaluará que la clase de la que hereda sea abstracta
+Se evaluará que implemente una interfaz
+Se evaluará que el objeto se llame oscar
